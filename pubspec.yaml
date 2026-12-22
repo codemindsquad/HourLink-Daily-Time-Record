@@ -1,0 +1,42 @@
+name: hourlink
+description: "HourLink: Daily Time Record for interns and friends."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: 3.5.0
+  go_router: 18.2.1
+  supabase_flutter: 2.18.5
+  intl: 0.20.3
+  uuid: 4.7.0
+  http: 1.7.0
+  timezone: 0.11.2
+  share_plus: 13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: 0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/hourlink-512.png
+    - config/supabase.json
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/hourlink-master.png
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: assets/branding/hourlink-master.png
+    background_color: '#1559E9'
+    theme_color: '#1559E9'
